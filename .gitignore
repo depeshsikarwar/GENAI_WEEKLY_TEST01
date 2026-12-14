@@ -1,0 +1,12 @@
+# Environment secrets
+.env
+
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Persisted local vector database (optional: remove if you want chroma_db committed, or keep ignored and rebuild)
+# Keeping chroma_db/ persisted locally; uncomment below if not committing binary SQLite files:
+# chroma_db/
